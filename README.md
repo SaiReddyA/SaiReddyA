@@ -15,7 +15,7 @@ saireddy-dotnetfs
 
 ## 🛠️ Technologies & Tools
 - **Languages:** C#, JavaScript, TypeScript, MS SQL
-- **Frameworks:** .NET (Core & MVC), Angular, Entity Framework, React JS, Flutter
+- **Frameworks:** .NET (Core & MVC), Angular, Entity Framework, React JS, Flutter, PetaPOCO
 - **Tools & Platforms:** Power BI, Git, Azure, Visual Studio, Visual Studio Code
 - **Others:** REST APIs, Unit Testing, Agile Development
 
@@ -42,7 +42,8 @@ saireddy-dotnetfs
 - **GitHub:** [Sai Reddy](https://github.com/SaiReddyA)
 - **Portfolio:** [My Portfolio](https://saireddya.github.io/sai-reddy-dotnet-developer-portfolio/)  
 - **Company**: [Reach Website](https://srproskillbridge.in/)  
- 
 
+
+ 
 🌟 *Thank you for visiting my profile. Let’s  collaborate and build something amazing together!* 🚀
 
